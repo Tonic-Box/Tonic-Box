@@ -1,6 +1,6 @@
 # 📝 About Me
 
-I’m deeply passionate about security research and low‑level software engineering. I live and breathe JVM internals and bytecode manipulation — probably more than anyone should! When I’m not tinkering under the hood of the JVM, you’ll find me immersed in the latest anime.
+I’m a security researcher and software engineer who excels at exploring low‑level systems and crafting creative solutions. I love building tools, experimenting with new technologies, and tackling challenging problems.
 
 # 🛠️ Skills & Technologies
 
